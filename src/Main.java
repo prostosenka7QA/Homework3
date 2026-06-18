@@ -32,45 +32,45 @@ public class Main {
     public static void main(String[] args) {
 
         // Завдання 1: ArrayList
-        ArrayList<Product> список = new ArrayList<>();
-        список.add(new Product("Телефон", 15000.0, true));
-        список.add(new Product("Ноутбук", 35000.0, true));
-        список.add(new Product("Навушники", 3000.0, false));
+        ArrayList<Product> list = new ArrayList<>();
+        list.add(new Product("Телефон", 15000.0, true));
+        list.add(new Product("Ноутбук", 35000.0, true));
+        list.add(new Product("Навушники", 3000.0, false));
 
         System.out.println("=== Всі продукти ===");
-        for (Product p : список) {
+        for (Product p : list) {
             p.printProductInfo();
         }
 
         // Завдання 2: HashSet
-        HashSet<String> категорії = new HashSet<>();
-        категорії.add("Електроніка");
-        категорії.add("Одяг");
-        категорії.add("Побутова техніка");
-        категорії.add("Електроніка"); // дублікат — не додасться
+        HashSet<String> kategoty = new HashSet<>();
+        kategoty.add("Електроніка");
+        kategoty.add("Одяг");
+        kategoty.add("Побутова техніка");
+        kategoty.add("Електроніка"); // дублікат — не додасться
 
-        System.out.println("Кількість категорій: " + категорії.size());
-        System.out.println("Є Електроніка? " + категорії.contains("Електроніка"));
-        System.out.println("Є Іграшки? " + категорії.contains("Іграшки"));
+        System.out.println("Кількість категорій: " + kategoty.size());
+        System.out.println("Є Електроніка? " + kategoty.contains("Електроніка"));
+        System.out.println("Є Іграшки? " + kategoty.contains("Іграшки"));
 
         // Завдання 3: HashMap
-        HashMap<String, Double> ціни = new HashMap<>();
-        ціни.put("Телефон", 15000.0);
-        ціни.put("Ноутбук", 35000.0);
-        ціни.put("Навушники", 3000.0);
+        HashMap<String, Double> price = new HashMap<>();
+        price.put("Телефон", 15000.0);
+        price.put("Ноутбук", 35000.0);
+        price.put("Навушники", 3000.0);
 
         System.out.println("\n=== Всі ціни ===");
-        for (String назва : ціни.keySet()) {
-            System.out.println(назва + " коштує " + ціни.get(назва));
+        for (String name : price.keySet()) {
+            System.out.println(name + " коштує " + price.get(name));
         }
 
         // Завдання 4: ділення
         System.out.println("\n=== Ділення ===");
-        double результат1 = divide(10, 2);
-        System.out.println("10 / 2 = " + результат1);
+        double rezult1 = divide(10, 2);
+        System.out.println("10 / 2 = " + rezult1);
 
-        double результат2 = divide(10, 0);
-        System.out.println("10 / 0 = " + результат2);
+        double rezult2 = divide(10, 0);
+        System.out.println("10 / 0 = " + rezult2);
 
         // Завдання 5: перевірка ціни
         System.out.println("\n=== Перевірка ціни ===");
